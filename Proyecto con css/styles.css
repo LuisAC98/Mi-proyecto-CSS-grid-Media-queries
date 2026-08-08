@@ -1,0 +1,315 @@
+/*Oswald font*/
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&display=swap');
+/*poppins font*/
+@import url('https://fonts.googleapis.com/css2?family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+/*font-family: "Oswald", sans-serif;*/
+/*font-family: "Poppins", sans-serif;*/
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+/* Mobile-first*/
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+figure {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+body {
+    background-image: url(assets/fondo.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+header {
+    background-color: #000;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    padding: 15px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+main {
+    background-color: #000;
+    max-width: 1200px;
+    margin: auto;
+    padding: 20px;
+    margin-top: 20px;
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+}
+
+.titulo {
+    font-family: "oswald", sans-serif;
+    font-size: 2rem;
+    font-weight: 700;
+    text-align: center;
+    color: #F7C600;
+}
+
+.logo-titulo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}
+
+/*menu*/
+.navbar {
+    display: flex;
+}
+
+.navbar ul {
+    color: #fff;
+    list-style: none;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+nav li a {
+    text-decoration: none;
+    font-family: "oswald", sans-serif;
+    font-size: 1.5rem;
+    color: #fff;
+    padding: 5px 5px;
+    margin: 5px;
+    text-align: center;
+}
+
+nav li a:hover {
+    color: #F7C600;
+}
+
+/*contenido*/
+.contenido {
+    display: flex;
+    flex-direction: column;
+    align-items: stretch;
+    gap: 1rem;
+}
+
+.contenido-aliados {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 1rem;
+}
+
+.texto-aliados {
+    width: 80%;
+}
+
+p {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #fff;
+    margin-bottom: 1rem;
+}
+
+.lista {
+    font-family: "Poppins", sans-serif;
+    font-size: 1rem;
+    line-height: 1.6;
+    color: #fff;
+    margin-bottom: 1rem;
+    padding-left: 2rem;
+}
+
+figcaption {
+    font-family: "Poppins", sans-serif;
+    font-size: 0.7rem;
+    line-height: 1.6;
+    color: #797979;
+    margin-bottom: 1rem;
+}
+
+.grid-habilidades {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    grid-template-areas:
+        "detective"
+        "combate"
+        "sigilo"
+        "estratega";
+}
+
+.grid-detective {
+    grid-area: detective;
+}
+
+.grid-combate {
+    grid-area: combate;
+}
+
+.grid-sigilo {
+    grid-area: sigilo;
+}
+
+.grid-estratega {
+    grid-area: estratega;
+}
+
+/*subtitulos*/
+
+.subtitulo {
+    font-family: "oswald", sans-serif;
+    font-size: 1.7rem;
+    line-height: 1.6;
+    color: #F7C600;
+    margin-bottom: 2rem;
+}
+
+/**habilidades**/
+.habilidades {
+    font-family: "Poppins", sans-serif;
+    font-size: 1.3rem;
+    line-height: 1.6;
+    color: #fff;
+}
+
+/**pie de pagina**/
+footer {
+    background-color: #444446;
+    text-decoration: none;
+    color: #fff;
+    padding: 10px;
+    width: 100%;
+    max-width: 1200px;
+    margin: auto;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 1rem;
+}
+
+footer p a {
+    color: #fff;
+}
+
+/* imagenes */
+.logo {
+    width: 70px;
+    height: auto;
+}
+
+.batman {
+    width: 100%;
+    max-width: 300px;
+    height: auto;
+    border: 3px solid #F7C600;
+
+}
+
+.bruce {
+    width: 500px;
+    border: 3px solid #F7C600;
+}
+
+.aliados {
+    width: 300px;
+    border: 3px solid #F7C600;
+}
+
+.villanos {
+    width: 500px;
+    border: 3px solid #F7C600;
+}
+
+/*media querie tablet*/
+@media (min-width: 768px) {
+    .contenido {
+        display: grid;
+        grid-template-columns: 1fr;
+        align-items: center;
+        gap: 1rem;
+    }
+
+    .contenido-aliados {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 1rem;
+    }
+
+    .grid-habilidades {
+        grid-template-columns: 1fr 1fr;
+        grid-template-areas:
+            "detective combate"
+            "sigilo estratega";
+    }
+
+    .contenido-aliados h3 {
+        grid-column: 1 / -1;
+    }
+
+    .navbar ul {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+/*media querie desktop*/
+@media (min-width:1024px) {
+    main {
+        padding: 40px;
+    }
+
+    .contenido {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        align-items: center;
+        gap: 2rem;
+    }
+
+    .descripcion {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+        margin-bottom: 2rem;
+    }
+
+    header {
+        display: flex;
+        flex-direction: row;
+        justify-content: space-between;
+        align-items: center;
+    }
+
+    .navbar {
+        margin: 2rem;
+    }
+
+    .logo-titulo {
+        margin: 1rem;
+        display: flex;
+        flex-direction: row;
+        justify-content: center;
+        align-items: center;
+    }
+}
